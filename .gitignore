@@ -1,0 +1,45 @@
+# Arduino IDE generated files
+*.hex
+*.lst
+*.sym
+*.map
+*.lk
+*.elf
+*.eep
+*.bin
+*.app
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Arduino IDE folders
+build/
+.libraries/
+.preproc/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled files
+*.o
+*.a
+*.exe
+*.dll
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
